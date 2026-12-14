@@ -8,9 +8,9 @@
     "android": {
       "package": "com.ecotrack.luismario",
       "permissions": [
-        "CAMERA",
-        "ACCESS_FINE_LOCATION",
-        "ACCESS_COARSE_LOCATION"
+        "android.permission.CAMERA",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION"
       ]
     },
     "plugins": [
@@ -28,6 +28,11 @@
           "locationWhenInUsePermission": "EcoTrack necesita acceder a tu ubicación para registrar las coordenadas del incidente."
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "4634387a-5306-4bad-b2b2-a21f7debc398"
+      }
+    }
   }
 }

@@ -70,10 +70,9 @@ Nombre: EcoTrack Mobile
 Sistema: Android
 Formato: APK
 
-Enlace de descarga:  Se esta compilando
-[Consultar y descargar EcoTrack Mobile](https://expo.dev/accounts/junitoklk/projects/ecotrack/builds/066357d0-8f09-4d43-8393-ed4e121cfe50)
-
-Código QR: Pendiente de generar con el enlace del APK.
+Enlace de descarga:  https://expo.dev/accounts/junitoklk/projects/ecotrack/builds/066357d0-8f09-4d43-8393-ed4e121cfe50
+Código QR: 
+![alt text](image.png)
 
 Repositorio GitHub
 

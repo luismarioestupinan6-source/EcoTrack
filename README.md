@@ -1,5 +1,85 @@
 # Welcome to your Expo app 👋
 
+EcoTrack Mobile
+
+Descripción del proyecto
+
+EcoTrack Mobile es una aplicación móvil que permite registrar incidentes ambientales desde un celular Android.
+
+Con esta aplicación se pueden reportar problemas relacionados con residuos sólidos, vertimientos, arbolado y ruido. También permite tomar fotografías y guardar la ubicación del incidente mediante el GPS.
+
+Estructura de carpetas
+
+EcoTrack/
+│
+├── src/
+│   ├── app/
+│   │   ├── _layout.tsx
+│   │   └── index.tsx
+│   │
+│   ├── components/
+│   │   ├── CategorySelector.jsx
+│   │   └── IncidentCard.jsx
+│   │
+│   └── hooks/
+│       └── useEcoSensors.js
+│
+├── assets/
+├── app.json
+├── eas.json
+├── package.json
+└── README.md
+
+Instalación del proyecto
+
+Para ejecutar el proyecto en un computador se deben seguir estos pasos:
+
+ Descargar el proyecto desde GitHub.
+
+git clone https://github.com/luismarioestupinan6-source/EcoTrack.git
+
+Entrar a la carpeta:
+
+cd EcoTrack
+
+Instalar las dependencias:
+
+npm install
+
+Ejecutar la aplicación:
+
+npx expo start
+
+Capturas de pantalla
+
+En este espacio se agregarán las imágenes de la aplicación funcionando en un celular Android.
+
+Pantalla principal.
+
+Registro de incidentes.
+
+Selección de fotografía.
+
+Ubicación GPS.
+
+Lista de reportes.
+
+Descarga de la aplicación
+
+Nombre: EcoTrack Mobile
+Sistema: Android
+Formato: APK
+
+Enlace de descarga: Pendiente de agregar cuando termine la compilación en EAS.
+
+Código QR: Pendiente de generar con el enlace del APK.
+
+Repositorio GitHub
+
+El código del proyecto se encuentra en el siguiente repositorio:
+
+https://github.com/luismarioestupinan6-source/EcoTrack
+
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
 ## Get started
